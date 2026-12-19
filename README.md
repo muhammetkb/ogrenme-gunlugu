@@ -6,3 +6,4 @@ Bu depo, derslerde ve bireysel çalışmalarımda yeni öğrendiğim programlama
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | Boole Cebri ve Lojik İfadelerin Sadeleştirilmesi | [boole-cebri/sadelestirme.md](boole-cebri/sadelestirme.md) |
